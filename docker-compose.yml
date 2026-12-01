@@ -1,0 +1,12 @@
+services:
+  invest:
+    build: .
+    image: mo-ex-cite
+    ports:
+      - "8000:8000"          # http://хост:8000 — и с телефона в той же сети
+    env_file: .env           # READONLY_TOKEN, BOT_TOKEN, IIS_DEDUCTION_TYPE…
+    environment:
+      DB_PATH: /app/data/invest.db   # поверх .env — путь внутри контейнера
+    volumes:
+      - ./data:/app/data     # SQLite: переживает пересборку образа
+    restart: unless-stopped

@@ -1,0 +1,8 @@
+# единые переводы строк в репозитории — LF; .bat живут с CRLF
+* text=auto
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.png binary
+*.jpg binary
+*.ico binary
+*.svg text

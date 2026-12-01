@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/* Палитра — как в control center стенда (CMP170HX/web/cc): тёмный фон,
+   моно-цифры, один акцент, единый ритм 12px. */
+@theme {
+  --color-bg: #0b0f14;
+  --color-panel: #11171f;
+  --color-panel-2: #16202c;
+  --color-note: #0a0e13;
+  --color-line: #1f2a36;
+  --color-line-2: #2a3846;
+  --color-ink: #c9d4de;
+  --color-dim: #7d8b99;
+  --color-ok: #3fb950;
+  --color-warn: #d29922;
+  --color-bad: #f85149;
+  --color-acc: #58a6ff;
+  --font-mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+
+body {
+  @apply bg-bg text-ink antialiased;
+  font: 14px/1.45 system-ui, "Segoe UI", sans-serif;
+}
+
+/* cc-мелочь: кнопки-пилюли и заметки моноширинным шрифтом */
+@utility btn {
+  @apply rounded-[7px] border border-line-2 bg-panel-2 px-2.5 py-1 font-mono text-xs
+         text-ink cursor-pointer hover:border-acc disabled:opacity-50 disabled:cursor-default;
+}
+
+@utility note {
+  @apply mt-3 rounded-md border border-line bg-note p-2 font-mono text-[11px]
+         leading-relaxed text-dim break-words;
+}

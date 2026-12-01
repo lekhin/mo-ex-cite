@@ -1,0 +1,18 @@
+# Не тащим в контекст сборки: образ собирается из исходников
+.git
+.gitignore
+.venv
+**/__pycache__
+**/*.pyc
+.pytest_cache
+.ruff_cache
+data
+frontend/node_modules
+frontend/dist
+screenshots
+chat-export-*.json
+messages_dump.txt
+PLAN.md
+README.md
+*.bat
+.env

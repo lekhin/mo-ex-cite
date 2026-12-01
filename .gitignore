@@ -1,0 +1,31 @@
+# секреты и локальные данные (токены, БД с портфелем, логи)
+.env
+.env.local
+data/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Node / фронтенд
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# редакторы и ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# личные файлы и временное (не для репозитория)
+PLAN.md
+chat-export-*.json
+messages_dump.txt
+screenshots/
+*.log

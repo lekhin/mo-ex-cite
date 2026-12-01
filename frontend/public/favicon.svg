@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#0b0f14"/>
+  <rect x="0" y="0" width="64" height="64" rx="14" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <!-- рост портфеля — подпись под буквами -->
+  <path d="M10 50 L24 42 L34 46 L54 30" fill="none" stroke="#3fb950" stroke-width="4"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M44 28 L56 28 L56 40" fill="none" stroke="#3fb950" stroke-width="4"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- mo | ex -->
+  <text x="32" y="34" font-family="ui-monospace, Consolas, monospace" font-size="24"
+        font-weight="bold" text-anchor="middle">
+    <tspan fill="#c9d4de">mo</tspan><tspan fill="#58a6ff">ex</tspan>
+  </text>
+</svg>
